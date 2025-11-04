@@ -143,10 +143,3 @@ AWS_SECRET_ACCESS_KEY=...
 AWS_REGION=us-east-1
 BEDROCK_MODEL_ID=anthropic.claude-3-sonnet-20240229-v1:0
 ```
-
-## 🔍 Verificar Modelos Disponíveis
-
-Para Gemini, rode:
-```bash
-python test_gemini.py
-```
